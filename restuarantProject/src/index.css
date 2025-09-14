@@ -1,0 +1,72 @@
+
+.outer{
+    height: 100vh;
+    width: 100%;
+    /* background: url("C:\Users\DELL\Desktop\REACT\restuarantProject\static\img\foodMenu.png"); */
+}
+.navbar{
+    height: 100px;
+    text-align: center;
+    /* background: url(https://plus.unsplash.com/premium_photo-1661777702966-aed29ab4106b?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8ZmFzdCUyMGZvb2QlMjByZXN0YXVyYW50fGVufDB8fDB8fHww); */
+    background-repeat: no-repeat;
+    background-size: 100%;
+
+}
+.outer>.menu>img{
+    background-size: cover;
+    height: 50vh;
+    width: 20%;
+    margin: 50px;
+    border: 2px solid black;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+}
+.outer>.navbar>nav>#logo>img{
+    height: 9vh;
+}
+.outer>.navbar>nav>#logo{
+    text-align: center;
+    width: 10%;
+}
+.outer>.navbar>nav>ol{
+    display: flex;
+    list-style: none;
+    gap: 30px;
+    width: 30%;
+    text-align: center;
+    align-items: center;
+    color: black;
+    font-size: larger;
+    font-weight: bolder;
+    padding-right: 20px;
+}
+.outer>.navbar>nav>ol>li{
+    cursor: pointer;
+    background-color: indianred;
+    padding: 10px 10px;
+    border-radius: 10px;
+    color: white;
+    font-weight: lighter;
+
+    &:hover{
+        transition: all 0.8s ease-in;
+        transform: scale(1.01);
+        letter-spacing: 1px;
+    }
+}S
+
+.outer>.menu{
+    display: flex;
+    align-items: center;
+}
+.content h3{
+    color: red;
+    letter-spacing: 3px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+.content p{
+    letter-spacing: 2px;
+    font-weight: 600;
+}

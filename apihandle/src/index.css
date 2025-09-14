@@ -1,0 +1,21 @@
+.share{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 150px;
+}
+.card{
+    height: 250px;
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 0 5px 5px rgba(0,0,0,0.8);
+
+    
+}
+.card>img{
+    height: 100px;
+    width: 30%;
+    object-fit: fill;
+}

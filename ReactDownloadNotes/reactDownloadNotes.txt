@@ -1,0 +1,24 @@
+code runner
+react snippet 
+
+
+
+download node js setup(thickall)
+vs code open terminal
+1.create the react folder check the node.js in terminal 
+command: node -v
+2.To create the react project
+command: npm create vite@latest
+3.give the project name 
+4.select framework React
+5.select a varient javascript
+6. command one by one in below given:
+	*cd projectname
+	*npm install
+	*npm run dev
+7.then follow link localhost
+  
+
+to run the React:
+->npm run dev
+ 

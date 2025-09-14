@@ -1,0 +1,50 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+body{
+    height: 100vh;
+    width: 100%;
+    background: linear-gradient(267deg, orange 5.5%, red 50%);
+}
+.app-outer{
+    display: flex;
+    height: 100vh;
+    width: 100%;
+    /* flex-direction: column; */
+    border: 2px solid black;
+    justify-content: center;
+    align-items: center;
+
+}
+.app-middle{
+    display: flex;
+    flex-direction: column;
+    width: 400px;
+    height: 200px;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid black;
+    border-radius: 20px;
+    background-color: white;
+
+}
+.app-button{
+    display: flex;
+    gap: 30px;
+}
+button{
+    padding: 10px 20px;
+    margin-top: 10px;
+    border-radius: 20px;
+    cursor: pointer;
+    border: 2px solid white;
+    transition: 0.3sec;
+}
+button:hover{
+    border-color: rgb(199, 13, 199);
+}
+button:focus{
+    transition: 0.4s;
+    transform: translateY(2px);
+}

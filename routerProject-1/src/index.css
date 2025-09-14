@@ -1,0 +1,128 @@
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+}
+nav{
+    display: flex;
+    list-style: none;
+    justify-content: space-around;
+    margin-top: 10px;
+}
+/* li{
+   color: blue;
+   position: relative;
+} */
+
+#headprops{
+    margin: 30px;
+    text-align: center;
+    letter-spacing: 3px;
+}
+.outer{
+    height: 80vh;
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
+}
+.cards{
+    /* border: 2px solid black; */
+    height: 200px;
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 5px 5px 10px  rgba(0,0,0,0.8);
+    cursor: pointer;
+    margin-bottom: 10px;
+
+
+
+    &:hover{
+        transition: all 0.8sec ease-in;
+        transform: scale(1.02);
+        border-bottom: 3px solid red;
+    }
+}
+/* .cards::after{
+    content: '';
+    height: 3px;
+    background-color: red;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0%;
+    transition: width 2s ease-in;
+} */
+.cards:hover::after{
+    width: 100%;
+}
+.cards img{
+    height: 120px;
+    width: 150px;
+    object-fit: cover;
+}
+.outerref{
+    display: flex;
+    height: 100vh;
+    width: 100%;
+    flex-direction: column;
+    align-items: center;
+    padding: 10vh 0;
+}
+.outerref{
+    letter-spacing: 3px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #555;
+}
+.middle{
+    display: flex;
+    flex-direction: column;
+    height: 50vh;
+    width: 30%;
+    /* border: 2px solid black; */
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+}
+.middle img{
+    height: 50vh;
+    width: 100%;
+    object-fit: cover;
+    box-shadow: 10px 5px 10xp rgba(0,0,0,0.8);
+    background: rgba(0,0,0,0.8);
+
+}
+.middle button{
+    margin-top: 10px;
+    background:transparent;
+    border: none;
+    &:hover{
+        transition: all 0.8s ease-out;
+        cursor: pointer;
+
+    }
+
+   
+}
+.middle button:focus{
+    font-variant-emoji: text;
+    color: red;
+   transform: scale(1.3) translateY(-5px)
+}
+.outereffect{
+    height: 90vh;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    margin-top: 20px;
+}
+.outereffect h2{
+    text-align: center;
+}
+
+

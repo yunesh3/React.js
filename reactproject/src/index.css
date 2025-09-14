@@ -1,0 +1,100 @@
+.outer{
+  display: flex;
+  align-items: center; 
+  background-color: #f5f0f0;
+  height: 100vh;
+  width: 100%;
+}
+.outer>.left{
+  flex-basis: 56%;
+  margin: 20px;
+  margin-left: 20%;
+}
+.outer>.left>h1{
+  color: blue;
+  font-weight: bolder;
+  font-size: 50px;
+  font-family: Arial, Helvetica, sans-serif;
+  margin-bottom: 0;
+}
+.outer>.left>p{
+  font-size: larger;
+}
+.outer>.right{
+  flex-basis: 45%;
+}
+
+form{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: white;
+  height: 350px;
+  width: 80%;
+  margin-top: 20%;
+  border: none;
+  box-shadow: 0 5px 10px rgb(0,0,0,0.4);
+  gap: 10px;
+}
+
+input{
+  width: 80%;
+  margin: 10px;
+  padding: 10px;
+  border: none;
+  
+}
+button{
+  width: 80%;
+  margin: 10px;
+  padding: 10px 20px;
+  background-color: rgba(0, 119, 255,0.8);
+  color: white;
+  border-radius: 5px;
+  letter-spacing: 2px;
+  font-size: large;
+  border: none;
+}
+h3{
+  color: blue;
+}
+a{
+  text-align: center;
+  text-decoration: none;
+}
+input::placeholder{
+  color: #777;
+  font-size: 15px;
+}
+#btn2{
+  margin-top: 10%;
+  width: 100%;
+  background-color: rgb(46, 209, 46);
+  letter-spacing: 0;
+}
+input:focus{
+  color: rgba(0, 119, 255,0.8);
+  background-color: whitesmoke;
+
+}
+
+/* signup page */
+
+
+.outer>.signright{
+  flex-basis: 45%;
+}
+
+
+#formsign{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: white;
+  height: 350px;
+  width: 80%;
+  margin-top: 20%;
+  border: none;
+  box-shadow: 0 5px 10px rgb(0,0,0,0.4);
+  gap: 10px;
+}
